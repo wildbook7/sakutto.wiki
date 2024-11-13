@@ -10,3 +10,7 @@ Welcome to the sakutto wiki!
 ## [next.config.js Options](https://nextjs.org/docs/pages/api-reference/next-config-js)
 
 `output: 'standalone'` について記載あり
+
+## その他
+
+* [Jotaiで快適フロントエンド開発](https://nulab.com/ja/blog/nulab/react-jotai/)
